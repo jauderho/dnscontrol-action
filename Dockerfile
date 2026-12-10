@@ -1,4 +1,4 @@
-FROM ghcr.io/jauderho/dnscontrol:v5.12.0@sha256:e5eba33f132e34375260f52ecf336f4b04864f178acd55b497e4324a3b8f9fc7
+FROM ghcr.io/jauderho/dnscontrol:v5.12.0@sha256:6b3230588f226bc92aa6b29a939c2a4b4566f6342908668bc9762a63f3c78a2d
 
 LABEL org.opencontainers.image.authors="Jauder Ho <jauderho@users.noreply.github.com>"
 LABEL org.opencontainers.image.url="https://github.com/jauderho/dockerfiles"
